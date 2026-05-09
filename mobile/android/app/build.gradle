@@ -180,3 +180,7 @@ apply from: new File(
     "../native_modules.gradle"
 )
 applyNativeModulesAppBuildGradle(project)
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named('preBuild') { dependsOn(rootProject.tasks.named('startApi')) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
