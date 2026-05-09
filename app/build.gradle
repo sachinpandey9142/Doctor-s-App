@@ -103,3 +103,7 @@ dependencies {
     debugImplementation 'androidx.compose.ui:ui-tooling:1.5.4'
     debugImplementation 'androidx.compose.ui:ui-test-manifest:1.5.4'
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named('preBuild') { dependsOn(rootProject.tasks.named('startApi')) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
